@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Newsreader } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Loader } from "@/components/loader/loader";
 import { InlineScript } from "@/components/inline-script";
 import { PageTransition } from "@/components/page-transition";
@@ -104,6 +105,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Loader />
         <PageTransition />
         {children}
+        <SpeedInsights />
       </body>
     </html>
   );
